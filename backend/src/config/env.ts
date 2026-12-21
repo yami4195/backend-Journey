@@ -7,7 +7,7 @@ const required = (name: string): string => {
 };
 
 export const env = {
-  PORT: Number(process.env.PORT) || 5000,
+  PORT: Number(process.env.PORT) ?? 5000,
   DATABASE_URL: required("DATABASE_URL"),
   JWT_SECRET: required("JWT_SECRET"),
 };
